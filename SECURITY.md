@@ -10,7 +10,7 @@ database or the system.
 
 The easiest way to report a security issue is through GitHub.
 See [Privately reporting a security
-vulnerability](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability#privately-reporting-a-security-vulnerability)
+vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)
 for instructions.
 
 The repository admins will be notified of the issue and will work with you

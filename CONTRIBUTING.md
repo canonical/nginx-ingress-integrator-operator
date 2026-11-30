@@ -18,12 +18,12 @@ This document explains the processes and practices recommended for contributing 
 - Once your pull request is approved, we squash and merge your pull request branch onto
   the `main` branch. This creates a linear Git commit history.
 - For further information on contributing, please refer to our
-  [Contributing Guide](https://github.com/canonical/is-charms-contributing-guide).
+  [Contributing Guide](https://github.com/canonical/platform-engineering-contributing-guide).
 
 ## Code of conduct
 
 When contributing, you must abide by the
-[Ubuntu Code of Conduct](https://ubuntu.com/community/ethos/code-of-conduct).
+[Ubuntu Code of Conduct](https://ubuntu.com/community/docs/ethos/code-of-conduct).
 
 ## Changelog
 
@@ -74,7 +74,7 @@ your pull request must provide the following details:
 - **Checklist**: Complete the following items:
 
   - The [charm style guide](https://canonical.com/juju/docs/juju-cli/3.6/reference/charm/charm-development-best-practices/) was applied
-  - The [contributing guide](https://github.com/canonical/is-charms-contributing-guide) was applied
+  - The [contributing guide](https://github.com/canonical/platform-engineering-contributing-guide) was applied
   - The changes are compliant with [ISD054 - Managing Charm Complexity](https://discourse.charmhub.io/t/specification-isd014-managing-charm-complexity/11619)
   - The documentation is updated
   - The PR is tagged with appropriate label (trivial, senior-review-required)
@@ -89,7 +89,7 @@ we use the [Canonical contributor license agreement](https://assets.ubuntu.com/v
 #### Canonical contributor agreement
 
 Canonical welcomes contributions to the Nginx Ingress Integrator charm. Please check out our
-[contributor agreement](https://ubuntu.com/legal/contributors) if you're interested in contributing to the solution.
+[contributor agreement](https://canonical.com/legal/contributors) if you're interested in contributing to the solution.
 
 The CLA sign-off is simple line at the
 end of the commit message certifying that you wrote it
@@ -149,7 +149,7 @@ that can be used for linting and formatting code when you're preparing contribut
 
 ### Build the rock and charm
 
-Use [Rockcraft](https://documentation.ubuntu.com/rockcraft/stable/) to create an
+Use [Rockcraft](https://ubuntu.com/containers/rockcraft/docs/latest/) to create an
 OCI image for the Nginx Ingress Integrator app, and then upload the image to a MicroK8s registry,
 which stores OCI archives so they can be downloaded and deployed.
 

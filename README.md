@@ -25,7 +25,7 @@ to this charm will be possible using a simple `juju integrate` command.
 ## Documentation
 
 Our documentation is stored in the `docs` directory
-and can be viewed at https://canonical.com/juju/docs/nginx-ingress-integrator-charm/.
+and can be viewed at https://canonical.com/juju/docs/nginx-ingress-integrator-charm/latest/.
 It is based on the Canonical starter pack
 and hosted on [Read the Docs](https://about.readthedocs.com/). In structuring,
 the documentation employs the [Diátaxis](https://diataxis.fr/) approach.
@@ -76,11 +76,11 @@ Refer to [How to add the NGINX route relation](https://canonical.com/juju/docs/n
 - [certificates](https://charmhub.io/nginx-ingress-integrator/integrations#certificates): Requires `tls-certificates`
   interface that facilitates the use of a TLS certificate.
 
-Refer to [Integrations](https://charmhub.io/nginx-ingress-integrator/integrations/) for more information
+Refer to [Integrations](https://charmhub.io/nginx-ingress-integrator/integrations) for more information
 about integrations.
 
 ## Learn more
-* [Read more](https://canonical.com/juju/docs/nginx-ingress-integrator-charm/)
+* [Read more](https://canonical.com/juju/docs/nginx-ingress-integrator-charm/latest/)
 * [Troubleshooting](https://matrix.to/#/#charmhub-charmdev:ubuntu.com)
 
 ## Project and community

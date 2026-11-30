@@ -10,7 +10,7 @@ You will need:
 
 * {ref}`Juju and MicroK8s <juju:tutorial>` installed. We'll also want to make sure the ingress add-on is enabled, which we can do by running `microk8s enable ingress`.
 
-* [Charmcraft](https://documentation.ubuntu.com/charmcraft) installed.
+* [Charmcraft](https://canonical.com/juju/docs/charmcraft/latest/) installed.
 
 * A working `nginx-ingress-integrator` deployment.
 

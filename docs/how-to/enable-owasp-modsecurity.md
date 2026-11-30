@@ -2,7 +2,7 @@
 
 # How to enable the OWASP ModSecurity web application firewall
 
-[ModSecurity](https://www.modsecurity.org/) is an open-source,
+[ModSecurity](https://modsecurity.org/) is an open-source,
 cross-platform web application firewall (WAF) engine for Apache, IIS,
 and NGINX that is developed by OWASP. You can enable the ModSecurity
 firewall in the NGINX ingress integrator charm using the

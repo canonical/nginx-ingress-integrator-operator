@@ -87,25 +87,6 @@ html_context = {
 }
 
 
-<<<<<<< before updating
-# Workaround for https://github.com/canonical/canonical-sphinx/issues/34
-if "discourse_prefix" not in html_context and "discourse" in html_context:
-    html_context["discourse_prefix"] = f"{html_context['discourse']}/t/"
-
-# Load MyST substitutions from reuse/substitutions.yaml
-if os.path.exists("./reuse/substitutions.yaml"):
-    with open("./reuse/substitutions.yaml", "r") as fd:
-        myst_substitutions = yaml.safe_load(fd.read())
-
-# Enable the edit button on pages
-html_theme_options = {
-    "source_edit_link": "https://github.com/canonical/nginx-ingress-integrator-operator",
-}
-
-
-
-=======
->>>>>>> after updating
 # Project slug for Read the Docs
 slug = "juju/docs/nginx-ingress-integrator-charm"
 

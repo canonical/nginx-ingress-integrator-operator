@@ -18,7 +18,7 @@ classifiers = [
 dependencies = [
   "charmlibs-interfaces-tls-certificates==1.13.0",
   "kubernetes==24.2",
-  "ops==3.10.0",
+  "ops==3.10.1",
   "pydantic==2.14.4",
 ]
 
